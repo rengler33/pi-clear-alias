@@ -1,0 +1,14 @@
+{
+  "name": "pi-clear-alias",
+  "version": "1.0.0",
+  "description": "Adds /clear as an alias for /new in the Pi coding agent.",
+  "type": "module",
+  "keywords": ["pi-package", "pi-extension", "slash-command"],
+  "files": ["clear.ts"],
+  "pi": {
+    "extensions": ["./clear.ts"]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  }
+}
